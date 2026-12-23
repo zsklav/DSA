@@ -16,7 +16,6 @@ class Solution:
                 if node.left:
                     q.append(node.left)
                 if node.right:
-                    right=node.right.val
                     q.append(node.right)
             res.append(node.val)       
         return res
