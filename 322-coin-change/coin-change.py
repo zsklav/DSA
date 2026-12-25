@@ -14,8 +14,8 @@ class Solution:
             ans=float("inf")
             for coin in coins:
                 ans=min(ans,1+dfs(remaining-coin))
-                memo[remaining]=ans
-            return memo[remaining]
+            memo[remaining]=ans
+            return ans
         res=dfs(amount)
         if res!=float("inf"):
             return res
